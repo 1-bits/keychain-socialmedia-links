@@ -55,6 +55,7 @@
       opacity: 0.7;
     }
 
+    /* Единая центрированная колонка без огромного разрыва посередине */
     .container {
       position: relative;
       z-index: 1;
@@ -62,31 +63,32 @@
       margin: 0 auto;
       height: 100vh;
       height: 100dvh;
-      padding: clamp(12px, 2.2dvh, 26px) 18px clamp(10px, 1.8dvh, 20px);
+      padding: clamp(14px, 2.5dvh, 28px) 18px clamp(12px, 2dvh, 22px);
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: space-between;
     }
 
-    .top-profile {
+    .main-stack {
+      width: 100%;
       display: flex;
       flex-direction: column;
       align-items: center;
-      width: 100%;
-      flex-shrink: 0;
+      margin: auto 0;
     }
 
     /* Увеличенный аватар */
     .avatar-wrap {
       position: relative;
-      width: clamp(114px, 16.5dvh, 146px);
-      height: clamp(114px, 16.5dvh, 146px);
+      width: clamp(132px, 18.5dvh, 166px);
+      height: clamp(132px, 18.5dvh, 166px);
       border-radius: 50%;
       padding: 4px;
       background: linear-gradient(135deg, #38BDF8 0%, #0284C7 100%) !important;
-      box-shadow: 0 10px 24px rgba(14, 165, 233, 0.24);
+      box-shadow: 0 10px 26px rgba(14, 165, 233, 0.25);
       margin-bottom: clamp(8px, 1.3dvh, 13px);
+      flex-shrink: 0;
     }
 
     .avatar-inner {
@@ -108,11 +110,11 @@
 
     /* Имя и бейджи */
     .username {
-      font-size: clamp(21px, 3.1dvh, 26px);
+      font-size: clamp(22px, 3.2dvh, 27px);
       font-weight: 800;
       color: #0F172A !important;
       letter-spacing: -0.4px;
-      margin-bottom: clamp(6px, 1dvh, 9px);
+      margin-bottom: clamp(5px, 0.9dvh, 8px);
       text-align: center;
       line-height: 1.15;
     }
@@ -122,7 +124,7 @@
       gap: 8px;
       justify-content: center;
       flex-wrap: wrap;
-      margin-bottom: clamp(10px, 1.7dvh, 16px);
+      margin-bottom: clamp(12px, 1.9dvh, 18px);
     }
 
     .badge {
@@ -130,26 +132,26 @@
       color: #334155 !important;
       border: 1px solid #E2E8F0;
       border-radius: 999px;
-      padding: clamp(4px, 0.6dvh, 5px) 13px;
+      padding: clamp(4px, 0.6dvh, 6px) 14px;
       font-size: clamp(12px, 1.6dvh, 13px);
       font-weight: 600;
       box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
       line-height: 1.2;
     }
 
-    /* Главная кнопка Instagram */
+    /* Увеличенная главная кнопка Instagram */
     .primary-btn {
       width: 100%;
       display: flex;
       align-items: center;
-      gap: 12px;
-      padding: clamp(9px, 1.45dvh, 13px) 16px;
-      border-radius: 16px;
+      gap: 14px;
+      padding: clamp(13px, 2dvh, 17px) 18px;
+      border-radius: 18px;
       text-decoration: none;
       background: linear-gradient(135deg, #1DA1F2 0%, #0284C7 100%) !important;
       color: #FFFFFF !important;
-      box-shadow: 0 8px 20px rgba(14, 165, 233, 0.28);
-      margin-bottom: clamp(10px, 1.6dvh, 18px);
+      box-shadow: 0 10px 24px rgba(14, 165, 233, 0.30);
+      margin-bottom: clamp(14px, 2.2dvh, 22px);
       transition: transform 0.16s ease, box-shadow 0.16s ease;
     }
 
@@ -158,10 +160,10 @@
     }
 
     .primary-icon {
-      width: clamp(34px, 4.6dvh, 40px);
-      height: clamp(34px, 4.6dvh, 40px);
-      border-radius: 11px;
-      background: rgba(255, 255, 255, 0.2) !important;
+      width: clamp(40px, 5.4dvh, 46px);
+      height: clamp(40px, 5.4dvh, 46px);
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.22) !important;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -175,31 +177,21 @@
     }
 
     .primary-title {
-      font-size: clamp(14px, 1.9dvh, 15.5px);
+      font-size: clamp(15px, 2.1dvh, 17px);
       font-weight: 700;
       color: #FFFFFF !important;
       line-height: 1.2;
     }
 
     .primary-sub {
-      font-size: clamp(11.5px, 1.55dvh, 13px);
+      font-size: clamp(12.5px, 1.7dvh, 14px);
       font-weight: 500;
-      color: rgba(255, 255, 255, 0.88) !important;
+      color: rgba(255, 255, 255, 0.90) !important;
       margin-top: 2px;
       line-height: 1.2;
     }
 
-    /* Центральная зона со списком */
-    .middle-links {
-      width: 100%;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      flex: 1;
-      min-height: 0;
-    }
-
-    /* Заголовок секции */
+    /* Заголовок секции — теперь плотно под кнопкой Instagram */
     .section-label {
       width: 100%;
       font-size: clamp(10.5px, 1.4dvh, 11.5px);
@@ -207,9 +199,8 @@
       letter-spacing: 0.9px;
       text-transform: uppercase;
       color: #0284C7 !important;
-      margin-bottom: clamp(6px, 1dvh, 10px);
+      margin-bottom: clamp(7px, 1.1dvh, 10px);
       padding-left: 4px;
-      flex-shrink: 0;
     }
 
     /* Список карточек */
@@ -217,7 +208,7 @@
       width: 100%;
       display: flex;
       flex-direction: column;
-      gap: clamp(6px, 1.05dvh, 10px);
+      gap: clamp(7px, 1.15dvh, 10px);
     }
 
     .link-card {
@@ -225,7 +216,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: clamp(8px, 1.3dvh, 12px) 15px;
+      padding: clamp(8.5px, 1.35dvh, 12px) 15px;
       border-radius: 15px;
       background-color: #FFFFFF !important;
       border: 1px solid #E2E8F0;
@@ -250,8 +241,8 @@
     }
 
     .card-icon {
-      width: clamp(32px, 4.4dvh, 38px);
-      height: clamp(32px, 4.4dvh, 38px);
+      width: clamp(33px, 4.5dvh, 39px);
+      height: clamp(33px, 4.5dvh, 39px);
       border-radius: 10px;
       background-color: #E0F2FE !important;
       color: #0284C7 !important;
@@ -292,7 +283,7 @@
     /* Нижний слоган */
     .footer-slogan {
       flex-shrink: 0;
-      padding-top: clamp(8px, 1.4dvh, 16px);
+      padding-top: clamp(6px, 1.2dvh, 12px);
       font-size: clamp(10px, 1.35dvh, 11.5px);
       font-weight: 700;
       letter-spacing: 1.8px;
@@ -324,8 +315,8 @@
   </div>
 
   <main class="container">
-    <div class="top-profile">
-      <!-- Фото профиля (подгружает оригинальный файл avatar.jpg из репозитория) -->
+    <div class="main-stack">
+      <!-- Увеличенное фото профиля -->
       <div class="avatar-wrap">
         <div class="avatar-inner">
           <img src="avatar.jpg" alt="esengineer_">
@@ -341,10 +332,10 @@
         <span class="badge">ex-NAVER</span>
       </div>
 
-      <!-- Кнопка Instagram -->
+      <!-- Увеличенная кнопка Instagram -->
       <a class="primary-btn" href="https://instagram.com/esengineer_" target="_blank" rel="noopener noreferrer">
         <div class="primary-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
             <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
             <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
@@ -355,9 +346,7 @@
           <span class="primary-sub">@esengineer_</span>
         </div>
       </a>
-    </div>
 
-    <div class="middle-links">
       <!-- Заголовок списка -->
       <div class="section-label">ОСНОВАТЕЛЬ И CTO</div>
 
